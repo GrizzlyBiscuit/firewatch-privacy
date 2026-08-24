@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FireWatch — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+           max-width: 760px; margin: 0 auto; padding: 24px; line-height: 1.6;
+           background: #0b0a1a; color: #e9e9f5; }
+    h1 { color: #ff4d8d; }
+    h2 { color: #21d4fd; margin-top: 28px; }
+    a { color: #21d4fd; }
+    code { background: #1a1830; padding: 2px 5px; border-radius: 4px; }
+    .updated { color: #9a98c0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>FireWatch — Privacy Policy</h1>
+  <p class="updated">Last updated: 2026-08-23</p>
+
+  <p><strong>FireWatch</strong> is a free, private, no-account wildfire-risk monitor for Android.
+  It runs entirely on your device. This policy explains exactly what data the app handles and why.</p>
+
+  <h2>1. No account, no backend, no advertising</h2>
+  <p>FireWatch has no user accounts, no login, no analytics SDK, no advertising SDK, and no server
+  that we operate. We do not collect, store, or sell any personal information.</p>
+
+  <h2>2. Location data — what happens to it</h2>
+  <p>To calculate wildfire risk for a place you choose, the app needs that place's
+  <strong>latitude and longitude</strong>. This is the core function of the app.</p>
+  <p><strong>Important and stated plainly:</strong> the coordinates you save are
+  <strong>transmitted from your device to third-party public data providers</strong> so the app can
+  fetch the risk information. Location is <em>not</em> kept on your device only and is <em>not</em>
+  "never shared." Specifically, for each saved location the app sends its coordinates to:</p>
+  <ul>
+    <li><strong>National Weather Service (api.weather.gov)</strong> — active fire-weather alerts for that point.</li>
+    <li><strong>Open-Meteo (api.open-meteo.com)</strong> — current temperature, wind, humidity.</li>
+    <li><strong>NASA FIRMS (firms.modaps.eosdis.nasa.gov)</strong> — active thermal-fire detections, <em>only if you supply a free NASA FIRMS MAP_KEY</em>; otherwise this source is skipped.</li>
+    <li><strong>NIFC / USGS WFIGS (ArcGIS REST services)</strong> — current wildfire incidents near the point.</li>
+  </ul>
+  <p>These requests are made directly from the app to those providers over HTTPS. The providers
+  receive the coordinates needed to answer the query. FireWatch does <strong>not</strong> attach any
+  identifier, account, or profile to these requests.</p>
+
+  <h2>3. What we do NOT do with location</h2>
+  <ul>
+    <li>We do <strong>not</strong> operate a server that receives or stores your coordinates.</li>
+    <li>We do <strong>not</strong> build a profile of you or your movements.</li>
+    <li>We do <strong>not</strong> sell, rent, or trade location data.</li>
+    <li>We do <strong>not</strong> share location with advertisers or data brokers.</li>
+    <li>Coordinates are used only for the live risk lookup and are not persisted by us beyond the
+    local storage of the place you chose (kept on your device in the app's private storage).</li>
+  </ul>
+
+  <h2>4. Local storage on your device</h2>
+  <p>Saved places (name, coordinates, radius) and your settings (check frequency, quiet hours,
+  optional FIRMS key) are stored <strong>locally on your device</strong> using the app's private
+  storage (Android <code>AsyncStorage</code>). They are not uploaded to us. Uninstalling the app
+  removes them.</p>
+
+  <h2>5. Notifications</h2>
+  <p>Risk-change notifications are generated <strong>entirely on your device</strong>. The app
+  compares a new assessment to the last one and, only when the danger level actually changes, shows
+  a local notification. No notification content is sent to any server.</p>
+
+  <h2>6. Background activity</h2>
+  <p>With your permission, FireWatch can periodically (minimum every 15 minutes) re-assess your
+  saved places in the background to notify you of changes. This reuses the same local data and the
+  same third-party lookups described above. Nothing is sent to us.</p>
+
+  <h2>7. Children</h2>
+  <p>FireWatch is a general public-safety informational tool and is not directed at children under 13.
+  We do not knowingly collect data from children.</p>
+
+  <h2>8. Changes &amp; contact</h2>
+  <p>This policy may be updated; the "Last updated" date reflects the current version. Questions can
+  be directed to the project repository issues page.</p>
+
+  <p><em>FireWatch is not an official emergency-alert system. Always follow instructions from local
+  authorities and official emergency services.</em></p>
+</body>
+</html>
